@@ -145,10 +145,10 @@ seg_mid <- seg[seg$minutes >= 30 & seg$minutes <= 45, ]
 table(seg_mid$state)
 aggregate(cbind(passes_per_min, density, centralization) ~ state, data = seg_mid, FUN = mean)
 
-# Figures 2 and 3
-boxplot(centralization ~ state, data = seg, main = "Figure 2: Degree centralization by score state",
+# Figures 4 & 5 (Appendix)
+boxplot(centralization ~ state, data = seg, main = "Figure 4: Degree centralization by score state",
         ylab = "Degree centralization")
-boxplot(passes_per_min ~ state, data = seg, main = "Figure 3: Passes per minute by score state",
+boxplot(passes_per_min ~ state, data = seg, main = "Figure 5: Passes per minute by score state",
         ylab = "Passes per minute")
 
 # Part 7: RQ2 - Which players change role with the score?
@@ -224,10 +224,10 @@ flank <- pos$flank[match(V(gu)$name, pos$player)]
 table(membership(comm), line)
 table(membership(comm), flank)
 
-# Figure 4: Leicester communities
+# Figure 2: Leicester communities
 V(gu)$label <- sub(".* ", "", V(gu)$name)
 set.seed(421)
-plot(comm, gu, main = "Figure 4: Leicester City passing communities")
+plot(comm, gu, main = "Figure 2: Leicester City passing communities")
 
 # Communities in each score state
 for (s in c("winning", "drawing", "losing")) {
@@ -317,7 +317,7 @@ role_all$change <- pmax(role_all$share_win, role_all$share_draw, role_all$share_
   pmin(role_all$share_win, role_all$share_draw, role_all$share_lose)
 head(role_all[order(role_all$change, decreasing = TRUE), ], 10)
 
-# RQ3 results (all teams, Table 9)
+# RQ3 results (all teams, Table 10)
 comm_teams[order(comm_teams$flank_match, decreasing = TRUE), ]
 mean(comm_teams$modularity)
 mean(comm_teams$line_match)
@@ -331,7 +331,7 @@ table(seg$state, seg$result)
 # Average measures for each score state and final result
 aggregate(cbind(passes_per_min, density, centralization) ~ state + result, data = seg, FUN = mean)
 
-# Figure 5: drawing segments only (every match starts at 0-0, so this is the fairest comparison)
+# Figure 3: drawing segments only (every match starts at 0-0, so this is the fairest comparison)
 boxplot(passes_per_min ~ result, data = seg[seg$state == "drawing", ],
         main = "Figure 5: Passes per minute while drawing, by final result",
         ylab = "Passes per minute")
