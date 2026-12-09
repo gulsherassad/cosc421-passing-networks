@@ -16,7 +16,7 @@ The raw files (matches.rds, events.rds) are too large for GitHub. Run 00_downloa
 
 ## Code
 - 00_download_data.R: downloads the 2015/16 Premier League data (run once, 10-20 minutes)
-- project.R: score-state tagging, network construction and all analysis (RQ1 to RQ4)
+- Project.R: score-state tagging, network construction and all analysis (RQ1 to RQ4)
 
 ## How to run
 1. Install packages: igraph, remotes, then remotes::install_github("statsbomb/StatsBombR")
