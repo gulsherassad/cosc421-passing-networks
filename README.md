@@ -23,3 +23,6 @@ The raw files (matches.rds, events.rds) are too large for GitHub. Run 00_downloa
 2. Set the working directory to this folder
 3. Run 00_download_data.R
 4. Run project.R
+
+## Note on figures
+Figures in the report were exported at higher resolution with their titles removed (the titles are given as captions in the report). The plotting code and results are otherwise the same as in Project.R.
