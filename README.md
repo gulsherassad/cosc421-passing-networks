@@ -26,3 +26,11 @@ The raw files (matches.rds, events.rds) are too large for GitHub. Run 00_downloa
 
 ## Note on figures
 Figures in the report were exported at higher resolution with their titles removed (the titles are given as captions in the report). The plotting code and results are otherwise the same as in Project.R.
+
+The image files in the figures folder use the numbering from our earlier draft. In the final report:
+- Figure1.png = Fig. 1
+- Figure2.png = Fig. 4 (Appendix)
+- Figure3.png = Fig. 5 (Appendix)
+- Figure4.png = Fig. 2
+- Figure5.png = Fig. 3
+- table9.png = Table 10 (Appendix)
